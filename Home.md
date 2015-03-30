@@ -30,3 +30,8 @@ For SwiftLink, choose "SwiftLink $DF00" (if you want to put it on IO2) or "Swift
 Then it asked to type the configuration string: here you can type the bbs server and port, to connect immediately, or you can type 'modem' to postpone the connection.
 If you postpone the connection remember to connect inside your terminal program: in the terminal type **ad host:port** + RETURN. 
 I suggest you to use NovaTerm v9.6 as a terminal program. Remember to select the SwiftLink RS-232 driver.
+
+Here some examples:
+
+![particles](https://github.com/abbruzze/kernal64/blob/master/images/bbs.PNG)
+![antidote.triad.se](https://github.com/abbruzze/kernal64/blob/master/images/bbs1.PNG)
