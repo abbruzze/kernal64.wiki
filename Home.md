@@ -42,3 +42,8 @@ Try to change the drive speed (Settings -> drive -> 1541 speed) from about 0.9 M
 I found some demo scene software to run only with this speed.
 
 Another settings to change can be the drive auto-sleep: disable the auto-sleep (Settings -> drive -> 1541 can go sleep): I found this useful, for example, for the Nostalgia games (https://www.n0stalgia.org/)
+
+### How to enable JiffyDOS
+To enable the JiffyDOS edit the kernal.bat (or kernal.sh) script and add to the java command the -Djiffydos.
+
+For example: javaw -server **-Djiffydos** -Xms128M -Xmx128M -cp %CP% -Djava.library.path=%LIB% ucesoft.c64.C64
