@@ -35,3 +35,10 @@ Here some examples:
 
 ![particles](https://github.com/abbruzze/kernal64/blob/master/images/bbs.PNG)
 ![antidote.triad.se](https://github.com/abbruzze/kernal64/blob/master/images/bbs1.PNG)
+
+### Drive issues
+Some games used sophisticated fast loaders: it can happen that the default settings are not able to permit those software to run properly.
+Try to change the drive speed (Settings -> drive -> 1541 speed) from about 0.9 MHz to 1MHz.
+I found some demo scene software to run only with this speed.
+
+Another settings to change can be the drive auto-sleep: disable the auto-sleep (Settings -> drive -> 1541 can go sleep): I found this useful, for example, for the Nostalgia games (https://www.n0stalgia.org/)
