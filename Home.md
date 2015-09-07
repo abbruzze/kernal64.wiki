@@ -47,3 +47,10 @@ Another settings to change can be the drive auto-sleep: disable the auto-sleep (
 To enable the JiffyDOS edit the kernal.bat (or kernal.sh) script and add to the java command the -Djiffydos.
 
 For example: javaw -server **-Djiffydos** -Xms128M -Xmx128M -cp %CP% -Djava.library.path=%LIB% ucesoft.c64.C64
+
+### How to use custom roms
+To load custom roms edit the kernal.bat (or kernal.sh) script and add to the java command the following switches:
+- -D1541kernal=1541 kernal file name
+- -Dkernal=C64 kernal file name
+
+Both file must be placed inside the roms directory of the main installation.
