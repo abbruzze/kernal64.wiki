@@ -54,3 +54,15 @@ To load custom roms edit the kernal.bat (or kernal.sh) script and add to the jav
 - -Dkernal=C64 kernal file name
 
 Both file must be placed inside the roms directory of the main installation.
+
+### CP/M support
+Yes, there is a support for the old (and probably unuseful) CP/M cartridge.
+Under the Settings -> I/O menù select the CP/M item: now you're ready to use the wonderful world of Z80 processor.
+In order to get ready with CP/M you have to download the Commodore CP/M boot disk (ftp://www.zimmers.net/pub/cbm/demodisks/c64/cpm/index.html) and run it.
+For further reading see also http://www.z80.eu/c64.html
+
+Here you can see the emulator running the MBasic from Microsoft:
+
+![MBasic](https://github.com/abbruzze/kernal64/blob/master/images/cpm.png)
+
+To make CP/M disks, please visit https://github.com/mist64/ctools
