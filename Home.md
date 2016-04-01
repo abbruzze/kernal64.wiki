@@ -77,3 +77,9 @@ Here you can see the emulator running the MBasic from Microsoft:
 ![MBasic](https://github.com/abbruzze/kernal64/blob/master/images/cpm.png)
 
 To make CP/M disks, please visit https://github.com/mist64/ctools
+
+### Stereo Dual SID
+Try to activate the second SID from Settings -> SID -> Dual SID on $DE00 or $DF00 (as if it were an external CRT).
+Now you have 2 SID running together in stereo mode.
+To appreciate this new sound, go to http://www.lyonlabs.org/commodore/stereo-sid/stereoplayer-10_3.d64 and run it.
+Try to play on of the stereo songs contained in the d64 and enjoy it (remember to set the external 2nd sid address to the same set in the emulator and to disable fast loading).
