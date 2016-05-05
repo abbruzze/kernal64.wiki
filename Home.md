@@ -16,7 +16,7 @@ Here a list of sites where you can find games, applications, utilities, etc:
 - http://www.lyonlabs.org/commodore/onrequest/geos.html
 - http://old.c64warez.com/
 
-### Connecting to a BBS
+### Connecting to a BBS (or to Internet)
 Yes, it's possible, still today, to connect to an old Bulletin Board System.
 For a list of BBS see http://cbbsoutpost.servebbs.com/
 
@@ -26,7 +26,7 @@ The latter one was used by cartridges, like SwiftLink and can run up to 38400 ba
 
 To activate an RS-232 implementation go to the Settings Menu, and select RS-232.
 Here you can choose the available implementations.
-The **Telnet** implementation must be used to connect to telnet BBS: in the pop-up insert the _host_:_port_ references followed by modem parameters _bits_,_parity_,_stop bits_. For example: borderlinebbs.dyndns.org:6502,8,n,1.
+The **Telnet** implementation must be used to connect to telnet BBS or in general to a telnet server: in the pop-up insert the _host_:_port_ references followed by modem parameters _bits_,_parity_,_stop bits_. For example: borderlinebbs.dyndns.org:6502,8,n,1.
 
 The **Tcp** implementation can be used to connect to a tcp endpoint, like CommodoreServer.com. In the pop-up use the following parameters: www.commodoreserver.com:1541,8,n,1
 
