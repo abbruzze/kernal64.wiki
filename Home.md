@@ -16,6 +16,12 @@ Here a list of sites where you can find games, applications, utilities, etc:
 - http://www.lyonlabs.org/commodore/onrequest/geos.html
 - http://old.c64warez.com/
 
+### Joystick & Keyboard
+The joystick can be emulated via keyboard or via a real USB joystick.
+The keyboard emulation is mapped on the keypad: the up,down,left,right buttons are mapped to the joystick directions, while the INS (or 0) button is mapped to the joystick fire button.
+
+For the keyboard I'm using the Italian Keboard Layout: take a look at the source ucesoft/c64/peripheral/keyboard/DefaultKeyboardMapper.scala.
+
 ### Connecting to a BBS (or to Internet)
 Yes, it's possible, still today, to connect to an old Bulletin Board System.
 For a list of BBS see http://cbbsoutpost.servebbs.com/
