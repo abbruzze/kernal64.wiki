@@ -18,7 +18,8 @@ Here a list of sites where you can find games, applications, utilities, etc:
 
 ### Joystick & Keyboard
 The joystick can be emulated via keyboard or via a real USB joystick.
-The keyboard emulation is mapped on the keypad: the up,down,left,right buttons are mapped to the joystick directions, while the INS (or 0) button is mapped to the joystick fire button.
+The joystick with keyboard emulation can be done via keypad (INS key is fire) or via custom keys chosen by the user.
+See Settings -> Joysticks menù.
 
 For the keyboard I'm using the Italian Keboard Layout: take a look at the source ucesoft/c64/peripheral/keyboard/DefaultKeyboardMapper.scala.
 
