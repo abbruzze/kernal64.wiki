@@ -74,7 +74,7 @@ To load custom ROMS edit the kernal.bat (or kernal.sh) script and edit the empty
 - -D1541kernal=1541 kernal file name
 - -Dkernal=C64 kernal file name
 
-Both file must be placed inside the roms directory of the main installation.
+Both files must be placed inside the roms directory of the main installation.
 
 For example, suppose you want to install the Dolphin DOS 2 on a Unix/Linux installation:
 
@@ -103,3 +103,20 @@ Try to activate the second SID from Settings -> SID -> Dual SID on $DE00 or $DF0
 Now you have 2 SID running together in stereo mode.
 To appreciate this new sound, go to http://www.lyonlabs.org/commodore/stereo-sid/stereoplayer-10_3.d64 and run it.
 Try to play on of the stereo songs contained in the d64 and enjoy it (remember to set the external 2nd sid address to the same set in the emulator and to disable fast loading).
+
+
+### Remoting (experimental)
+Share your Kernal64's screen and input devices with another player on the network!
+Go to Settings -> Remoting -> On and select the local listening port. From now on you will see a (?) blinking in the window's title bar, meaning that it is listening for an incoming connection.
+
+Now the other player can run the remoteclient script with the host and port parameters (host and port of the Kernal64's listening server) on the command line.
+
+On the server the blinking (?) become (R), meaning that a connection has been established.
+The server screen has been remoted on the client and the player on the client can use his own keyboard as if it were on the server.
+
+To play a game in a two-player mode on the server select the input devices: On the server you can use both the keyboard or the USB joystick, while on the client you have to use just the keyboard (custom keys or keypad).
+
+Here an example of the Pit Stop 2 game (I did not make an instant snapshot on both client and server...) :
+
+![Remote server](https://github.com/abbruzze/kernal64/blob/master/images/remote_master.jpg)
+![Remote client](https://github.com/abbruzze/kernal64/blob/master/images/remote_client.jpg)
