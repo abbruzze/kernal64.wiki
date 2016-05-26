@@ -69,28 +69,22 @@ I found some demo scene software to run only with this speed.
 
 Another settings to change can be the drive auto-sleep: disable the auto-sleep (Settings -> drive -> 1541 can go sleep): I found this useful, for example, for the Nostalgia games (https://www.n0stalgia.org/)
 
-### How to enable JiffyDOS
-To enable the JiffyDOS edit the kernal.bat (or kernal.sh) script and add to the java command the -Djiffydos.
-
-For example: javaw -server **-Djiffydos** -Xms128M -Xmx128M -cp %CP% -Djava.library.path=%LIB% ucesoft.c64.C64
-
-### How to use custom roms
-To load custom roms edit the kernal.bat (or kernal.sh) script and add to the java command the following switches:
+### How to use custom ROMS
+To load custom ROMS edit the kernal.bat (or kernal.sh) script and edit the empty KERNALS_ROMS variable. Follow the instructions in the script and add the following switches:
 - -D1541kernal=1541 kernal file name
 - -Dkernal=C64 kernal file name
 
 Both file must be placed inside the roms directory of the main installation.
 
-For example, suppose you want to install the Dolphin DOS 2, with the custom roms 
-- DD_2_C1541.rom for the drive's kernel
-- DD_2_Kernal.rom for the C64's kernal
+For example, suppose you want to install the Dolphin DOS 2 on a Unix/Linux installation:
 
-1. Put the roms above under the roms directory.
-2. Modify the kernal.bat (or kernal.sh) script, setting the -D1541kernal and -Dkernal variables as explained before.
-3. Run the emulator: you will see the welcome screen with the Dolphin DOS message.
-4. Go to Settings -> Drive and select Parallel cable enabled
-5. Go to Setting -> Drive -> RAM Expansion and select the range $8000 - $9FFF
-6. Reset the emulator
+1. Edit the kernal64.sh script
+2. Set the KERNALS_ROMS variable: KERNALS_ROMS="-Dkernal=DD_2_C1541.rom -D1541kernal=DD_2_Kernal.rom"
+3. Put the two ROMS files DD_2_C1541.rom, DD_2_Kernal.rom in the roms directory
+4. Run the emulator: you will see the welcome screen with the Dolphin DOS message
+5. Go to Settings -> Drive and select Parallel cable enabled
+6. Go to Setting -> Drive -> RAM Expansion and select the range $8000 - $9FFF
+7. Reset the emulator
 
 ### CP/M support
 Yes, there is a support for the old (and probably unuseful) CP/M cartridge.
