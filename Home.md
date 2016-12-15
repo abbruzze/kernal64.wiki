@@ -33,9 +33,11 @@ The latter one was used by cartridges, like SwiftLink and can run up to 38400 ba
 
 To activate an RS-232 implementation go to the Settings Menu, and select RS-232.
 Here you can choose the available implementations.
-The **Telnet** implementation must be used to connect to telnet BBS or in general to a telnet server: in the pop-up insert the _host_:_port_ references followed by modem parameters _bits_,_parity_,_stop bits_. For example: borderlinebbs.dyndns.org:6502,8,n,1.
+The **Telnet** implementation must be used to connect to telnet BBS or in general to a telnet server: in the pop-up insert the _host_:_port_ references followed by modem parameters _baud_,_bits_,_parity_,_stop bits_. For example: borderlinebbs.dyndns.org:6502,1200,8,n,1.
 
-The **Tcp** implementation can be used to connect to a tcp endpoint, like CommodoreServer.com. In the pop-up use the following parameters: www.commodoreserver.com:1541,8,n,1
+The **Tcp** implementation can be used to connect to a tcp endpoint, like CommodoreServer.com. In the pop-up use the following parameters: www.commodoreserver.com:1541,1200,8,n,1
+
+The **Process** implementation executes an external process and uses its input/output stream to read/write bytes that will be exchanged with the RS-232. A good example is the Slack client from http://1amstudios.com/2016/11/27/c64-slack-client. In this case the external process is the nodejs executable that runs the app.js application.
 
 For **SwiftLink**, choose "SwiftLink $DF00" (if you want to put it on IO2) or "SwiftLink $DE00 + REU" to install a SwiftLink on $DE00 + 512K of REU on $DF00.
 Then it asked to type the configuration string: here you can type the bbs server and port, to connect immediately, or you can type 'modem' to postpone the connection.
