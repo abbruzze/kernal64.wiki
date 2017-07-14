@@ -21,7 +21,7 @@ The joystick can be emulated via keyboard or via a real USB joystick.
 The joystick with keyboard emulation can be done via keypad (INS key is fire) or via custom keys chosen by the user.
 See Settings -> Joysticks menù.
 
-For the keyboard I'm using the Italian Keboard Layout: take a look at the source ucesoft/c64/peripheral/keyboard/DefaultKeyboardMapper.scala.
+For the keyboard I'm using the Italian Keboard Layout:from 1.4.0 the layout can be modified with the Keyboard Editor and saved in an external file.
 
 ### Connecting to a BBS (or to Internet)
 Yes, it's possible, still today, to connect to an old Bulletin Board System.
@@ -72,7 +72,7 @@ I found some demo scene software to run only with this speed.
 Another settings to change can be the drive auto-sleep: disable the auto-sleep (Settings -> drive -> 1541 can go sleep): I found this useful, for example, for the Nostalgia games (https://www.n0stalgia.org/)
 
 ### How to use custom ROMS
-To load custom ROMS edit the kernal.bat (or kernal.sh) script and edit the empty KERNALS_ROMS variable. Follow the instructions in the script and add the following switches:
+To load custom ROMS edit the k64.bat or k64.sh (or k128.bat/sh) script and edit the empty KERNALS_ROMS variable. Follow the instructions in the script and add the following switches:
 - -D1541kernal=1541 kernal file name
 - -Dkernal=C64 kernal file name
 
@@ -80,7 +80,7 @@ Both files must be placed inside the roms directory of the main installation.
 
 For example, suppose you want to install the Dolphin DOS 2 on a Unix/Linux installation:
 
-1. Edit the kernal64.sh script
+1. Edit the k64.sh (or k128.sh) script
 2. Set the KERNALS_ROMS variable: KERNALS_ROMS="-Dkernal=DD_2_C1541.rom -D1541kernal=DD_2_Kernal.rom"
 3. Put the two ROMS files DD_2_C1541.rom, DD_2_Kernal.rom in the roms directory
 4. Run the emulator: you will see the welcome screen with the Dolphin DOS message
