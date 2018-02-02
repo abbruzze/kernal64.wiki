@@ -3,6 +3,7 @@
 ### Software
 The **Kernal64** emulator can execute programs taken, mainly, from four types of devices:
 - D64,G64 1541 disk format
+- D71 1571 disk format
 - TAP/T64 tape format
 - PRG files
 - CRT, cartridges
