@@ -74,9 +74,11 @@ I found some demo scene software to run only with this speed.
 Another settings to change can be the drive auto-sleep: disable the auto-sleep (Settings -> drive -> 1541 can go sleep): I found this useful, for example, for the Nostalgia games (https://www.n0stalgia.org/)
 
 ### How to use custom ROMS
-To load custom ROMS edit the k64.bat or k64.sh (or k128.bat/sh) script and edit the empty KERNALS_ROMS variable. Follow the instructions in the script and add the following switches:
+To load custom ROMS edit the k64.bat or k64.sh (or k128.bat/sh) script and edit the empty KERNALS_ROMS variable. Follow the instructions in the script and add the following switches (for 1541):
 - -D1541kernal=1541 kernal file name
 - -Dkernal=C64 kernal file name
+
+Change -D1541kernal with -D1571kernal or -D1581kernal for 1571 or 1581 drives.
 
 Both files must be placed inside the roms directory of the main installation.
 
