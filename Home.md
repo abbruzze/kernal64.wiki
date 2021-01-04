@@ -71,10 +71,10 @@ Here an example, the IRC program:
 
 ### Drive issues
 Some games used sophisticated fast loaders: it can happen that the default settings are not able to permit those software to run properly.
-Try to change the drive speed (Settings -> drive -> 1541 speed) from about 0.9 MHz to 1MHz.
-I found some demo scene software to run only with this speed.
+Try to change the drive speed in the drives panel (Settings -> Drives) checking "Max speed".
+I found some demo scene software to run with this setting only.
 
-Another settings to change can be the drive auto-sleep: disable the auto-sleep (Settings -> drive -> 1541 can go sleep): I found this useful, for example, for the Nostalgia games (https://www.n0stalgia.org/)
+Another settings to change can be the drive auto-sleep: uncheck "Can go sleep" in the panel; I found this useful, for example, for the Nostalgia games (https://www.n0stalgia.org/)
 
 ### CP/M support
 Yes, there is a support for the old (and probably unuseful) CP/M cartridge.
