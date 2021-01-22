@@ -18,7 +18,7 @@ Here a list of sites where you can find games, applications, utilities, etc:
 - http://www.haddewig.de/nogames64/tools.html
 - http://www.c64.com/
 - http://csdb.dk/
-- http://www.lyonlabs.org/commodore/onrequest/geos.html
+- https://www.lyonlabs.org/commodore/onrequest/geos/index.html
 - http://old.c64warez.com/
 
 ### Joystick & Keyboard
