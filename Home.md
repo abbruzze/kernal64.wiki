@@ -21,6 +21,37 @@ Here a list of sites where you can find games, applications, utilities, etc:
 - https://www.lyonlabs.org/commodore/onrequest/geos/index.html
 - http://old.c64warez.com/
 
+### Supported Cartridges / Expansions
+- WiC64
+- BeamReacer
+- REU
+- GEORAM
+- SwiftLink
+- DigiMAX
+- ActionReplay
+- KCS
+- FinalCartridge I
+- FinalCartridge III
+- Simon's Basic
+- Comal 80
+- Magic Desk
+- Dinamic
+- Game System
+- Warp Speed
+- Easy Flash
+- Ocean
+- Fun Play
+- Super Games
+- Epyx Fastloader
+- Super snapshot 5
+- GMOD2
+- GMOD3
+- Zaxxon
+- Mach 5
+- Page Fox
+- CP/M
+- Dual SID
+
 ### Joystick & Keyboard
 The joystick can be emulated via keyboard or via a real USB joystick.
 The joystick with keyboard emulation can be done via keypad (INS key is fire) or via custom keys chosen by the user.
