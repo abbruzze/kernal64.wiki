@@ -211,7 +211,7 @@ Another settings to change can be the drive auto-sleep: uncheck "Can go sleep" i
 ### CP/M support
 Yes, there is a support for the old (and probably unuseful) CP/M cartridge.
 Under the Settings -> I/O menù select the CP/M item: now you're ready to use the wonderful world of Z80 processor.
-In order to get ready with CP/M you have to download the Commodore CP/M boot disk (ftp://www.zimmers.net/pub/cbm/demodisks/c64/cpm/index.html) and run it.
+In order to get ready with CP/M you have to download the Commodore CP/M boot disk (http://www.zimmers.net/anonftp/pub/cbm/demodisks/c64/cpm/index.html) and run it.
 For further reading see also http://www.z80.eu/c64.html
 
 Here you can see the emulator running the MBasic from Microsoft:
