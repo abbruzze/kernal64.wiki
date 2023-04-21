@@ -51,6 +51,9 @@ Here a list of sites where you can find games, applications, utilities, etc:
 - Page Fox
 - CP/M
 - Dual SID
+- Super Explode
+- RAM Cart
+- Isepic
 
 ### Joystick & Keyboard
 The joystick can be emulated via keyboard or via a real USB joystick.
